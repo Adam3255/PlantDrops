@@ -2,14 +2,14 @@
   <head>
     <style>
       h1{
-        colour: Green;
+        color: Green;
         border: 2px black;
       }
       h2 { 
-        colour: black;
+        color: black;
       }
       img {
-        border: 2px black;
+        border: 2px solid black;
       }
     </style>
   </head>
